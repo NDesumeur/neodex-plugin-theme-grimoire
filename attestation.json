@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themegrimoire",
   "repo": "NDesumeur/neodex-plugin-theme-grimoire",
-  "version": "1.0.0",
-  "sha256": "35c4705a13d54138b01231d9a2647334cd1e303818b2a65e5fd69fded9c574e3",
-  "approvedAt": "2026-11-22T19:05:25.568Z",
+  "version": "1.1.0",
+  "sha256": "e38e18624188dce9200ab5b94e74e7e4ff4c1cf70fa22a0943d43de29637b492",
+  "approvedAt": "2026-12-25T02:28:41.735Z",
   "neobase": ">=4.1.0",
-  "signature": "RZu1qUEz5C6EZ8C/8KDJCwbkeiXkeIgeIxhDBCfUzzH61d3aNnxBt9YbLoRF3LJoCWNzXpzI9rdIwVVw7t5YCg=="
+  "signature": "Fswz4IxwynJB2LIf36BK+TZB243SYceg/sqTSzgob0yHn4rdEWMpQjW9AkKo4xEVRw6Oiv0vfPfI0EwlVzx0Bg=="
 }
