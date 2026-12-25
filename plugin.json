@@ -1,7 +1,7 @@
 {
   "id": "neodex.themegrimoire",
   "name": "Thème Grimoire",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#f5dca0",
       "third": "#d0603f",
       "lift": 1.8,
-      "about": "Les boîtes de dialogue d’un jeu de rôle : double cadre doré sur parchemin sombre."
+      "about": "Les boîtes de dialogue d’un jeu de rôle : double cadre doré sur parchemin sombre.",
+      "css": "grimoire.css",
+      "taskbar": "grimoire-barre.css"
     }
   ]
 }
